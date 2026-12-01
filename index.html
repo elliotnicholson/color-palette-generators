@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Color Palette Generator</title>
+<style>
+body{font-family:Arial;background:#f8fafc;padding:25px}
+main{max-width:650px;margin:auto;background:white;padding:25px;border-radius:12px}
+button{padding:12px;margin:8px 0;background:#334155;color:white;border:0;border-radius:6px;cursor:pointer}
+#palette{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.swatch{height:150px;border-radius:8px;display:flex;align-items:end;justify-content:center;padding:5px;box-sizing:border-box;color:white;font-size:12px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<main>
+<h1>Color Palette Generator</h1>
+<p>Generate a fresh set of five colors.</p>
+<button id="generate">Generate Palette</button>
+<div id="palette"></div>
+<p id="message">Click a color to copy its HEX code.</p>
+</main>
+<script>
+const palette=document.getElementById("palette");
+const message=document.getElementById("message");
+function randomColor(){
+return "#"+Math.floor(Math.random()*16777216)
+.toString(16).padStart(6,"0").toUpperCase();
+}
+function generate(){
+palette.innerHTML="";
+for(let i=0;i<5;i++){
+const color=randomColor();
+const swatch=document.createElement("button");
+swatch.className="swatch";
+swatch.style.backgroundColor=color;
+swatch.textContent=color;
+swatch.onclick=async()=>{
+try{
+await navigator.clipboard.writeText(color);
+message.textContent=color+" copied successfully.";
+}catch(e){
+message.textContent="Clipboard unavailable. HEX: "+color;
+}
+};
+palette.append(swatch);
+}
+}
+document.getElementById("generate").onclick=generate;
+generate();
+</script>
+</main>
+</body>
+</html>
