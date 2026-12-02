@@ -1,1 +1,12 @@
-# color-palette-generators
+# Color Palette Generator
+
+A simple tool for generating color palettes.
+
+## Features
+- Generate color combinations
+- View color palettes
+- Display color codes
+- Explore different colors
+
+## Purpose
+To help users create attractive color combinations.
