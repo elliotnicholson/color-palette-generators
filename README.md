@@ -10,3 +10,5 @@ A simple tool for generating color palettes.
 
 ## Purpose
 To help users create attractive color combinations.
+## Usage
+Generate different color combinations and explore their color codes.
