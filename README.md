@@ -14,3 +14,6 @@ To help users create attractive color combinations.
 Generate different color combinations and explore their color codes.
 ## Project Goals
 Support creative exploration of color combinations.
+## Key Benefits
+- Creative color combinations
+- Convenient palette exploration
