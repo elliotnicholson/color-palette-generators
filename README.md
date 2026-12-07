@@ -17,3 +17,5 @@ Support creative exploration of color combinations.
 ## Key Benefits
 - Creative color combinations
 - Convenient palette exploration
+## Future Improvements
+- Add palette export options.
