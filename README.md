@@ -19,3 +19,5 @@ Support creative exploration of color combinations.
 - Convenient palette exploration
 ## Future Improvements
 - Add palette export options.
+## Usage Tips
+Choose complementary colors for balanced designs.
