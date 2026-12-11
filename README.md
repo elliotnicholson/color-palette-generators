@@ -21,3 +21,5 @@ Support creative exploration of color combinations.
 - Add palette export options.
 ## Usage Tips
 Choose complementary colors for balanced designs.
+## Maintenance Notes
+Review generated palette color formats.
